@@ -18,7 +18,31 @@ public class HashTable implements DataTable {
 	}
 
 	private int hashFunction(String key) {
-		throw new UnsupportedOperationException("Implement hash function for Module 2");
+		String salted_key = key + "Billy Phung"; //OR key = key + "name" (bad practice however) 
+		
+		//Polynomial Rolling Hash
+		//
+		// initialize result variable
+		// loop through each char/byte
+		//	 for each char/byte, do some math on the result variable
+		//
+		// for primary hash: floorMod by capacity and return it (return Math.floorMod(hash, capacity);) <--returns a real index
+		// else for secondary hash: convert to odd num and return it
+
+		//What's FNV Hash???
+
+		
+	}
+
+	//helper method for double hashing
+	private int doubleHash(String key){
+		//Polynomial Rolling Hash
+		//
+		//Initialize result variable
+		//loop through each char/byte
+		//	for each char/byte, do some math on the result variable
+		//
+		//convert to odd num and return it
 	}
 
 	@Override
